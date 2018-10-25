@@ -6,8 +6,8 @@ hqTestLite was built BY developers who want to apply TDD in Data Management scen
 
 Regards,
 
-Jason Williscroft
-Chief Engineer
+Jason Williscroft<br />
+Chief Engineer<br />
 [HotQuant, Inc.](https://hotquant.com)
 
 ***
